@@ -43,7 +43,12 @@ public class App {
 	Persona persona1 = new Persona();
 	System.out.println(persona1.getPrimerApellido());
 	
-	
+	// Cambiar el valor de la variable primerApellido, que es privada
+
+	persona1.setPrimerApellido("Machado");
+
+	// Comprobando que el valor de la variable primerApellido ha sido cambiado
+	System.out.println(persona1.getPrimerApellido());
 	
 	
 	
